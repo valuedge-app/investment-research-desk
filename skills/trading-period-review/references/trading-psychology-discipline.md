@@ -1,0 +1,4 @@
+# Original reflection exercises
+Outcome/process matrix: profitable + followed rules; profitable + broke rules; loss + followed rules; loss + broke rules. The process and outcome axes are independent. Evaluate the decision only using what was known then.
+A measurable exercise: before making any decision, write the user's own checklist; later record pass/fail/unknown without rewriting the checklist to fit the outcome. If the user wants a journal note, require an explicit separate save workflow.
+References: Mark Douglas, Trading in the Zone, for probabilistic thinking. Brett Steenbarger, The Daily Trading Coach, for structured self-coaching. Alexander Elder, The New Trading for a Living, for discipline and record keeping. Do not imitate the authors, imply endorsement, or offer clinical diagnoses.

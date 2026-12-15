@@ -1,0 +1,4 @@
+# Selection controls
+Predeclare objective and scope; record candidate count, development window, validation evidence and reasons for nonqualification. The best observed candidate among many can appear strong purely because of selection. Holdout reuse invalidates its independence. A nonqualifier is not an edge; do not search repeatedly until a favorable result appears.
+David H. Bailey, Jonathan M. Borwein, Marcos López de Prado, and Qiji Jim Zhu, The Probability of Backtest Overfitting, Journal of Computational Finance (2017). The paper motivates selection-aware validation. Attribute its CSCV or PBO method to a ValuEdge result only when the returned evidence establishes that it was used.
+Return actual study result, number tested, holdout dates and limits. Past results do not predict future performance.

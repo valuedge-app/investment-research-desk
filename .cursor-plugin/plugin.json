@@ -1,0 +1,29 @@
+{
+  "name": "investment-research-desk",
+  "version": "1.0.0",
+  "description": "Screen stocks, check ETF overlap and test the growth implied by a share price. Build a ValuEdge research report you can revisit after earnings.",
+  "author": {
+    "name": "ValuEdge",
+    "email": "hello@valuedge.app"
+  },
+  "homepage": "https://valuedge.app/connect",
+  "repository": "https://github.com/valuedge-app/investment-research-desk",
+  "license": "MIT",
+  "keywords": [
+    "investment research",
+    "stock analysis",
+    "stock screener",
+    "ETF exposure",
+    "financial data",
+    "valuation",
+    "earnings",
+    "portfolio analysis",
+    "technical analysis",
+    "backtesting",
+    "dividends",
+    "equity research"
+  ],
+  "logo": "assets/valuedge.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}

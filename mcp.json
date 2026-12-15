@@ -1,0 +1,68 @@
+{
+  "mcpServers": {
+    "valuedge": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp"
+    },
+    "valuedge-financial-data": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/financial-data"
+    },
+    "valuedge-trading-assistant": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/trading-assistant"
+    },
+    "valuedge-dividends": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/dividends"
+    },
+    "valuedge-day-trading": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/day-trading"
+    },
+    "valuedge-value-investing": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/value-investing"
+    },
+    "valuedge-trading": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/trading"
+    },
+    "valuedge-screener": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/screener"
+    },
+    "valuedge-ownership": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/ownership"
+    },
+    "valuedge-market-data": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/market-data"
+    },
+    "valuedge-broker-sync": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/broker-sync"
+    },
+    "valuedge-quant": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/quant"
+    },
+    "valuedge-technical-analysis": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/technical-analysis"
+    },
+    "valuedge-stock-analysis": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/stock-analysis"
+    },
+    "valuedge-portfolio": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/portfolio"
+    },
+    "valuedge-watchlist": {
+      "type": "http",
+      "url": "https://valuedge.app/mcp/watchlist"
+    }
+  }
+}
